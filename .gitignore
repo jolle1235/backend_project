@@ -1,0 +1,107 @@
+# =========================
+# General / OS
+# =========================
+*.log
+*.tmp
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# =========================
+# Python (FastAPI)
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+.venv/
+env/
+venv/
+ENV/
+*.egg-info/
+*.egg
+*.manifest
+*.spec
+.coverage
+htmlcov/
+.mypy_cache/
+.pytest_cache/
+.tox/
+.cache/
+
+# =========================
+# .NET
+# =========================
+bin/
+obj/
+[Bb]uild/
+[Bb]uild[Ll]og.*
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.ncrunch*
+_ReSharper*/
+*.DotSettings.user
+
+# ASP.NET Scaffolding
+ScaffoldingReadMe.txt
+
+# NuGet
+*.nupkg
+*.snupkg
+.nuget/
+packages/
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# =========================
+# Java (Spring Boot)
+# =========================
+*.class
+*.jar
+*.war
+*.ear
+*.iml
+.idea/
+*.log
+*.project
+*.classpath
+*.settings/
+target/
+build/
+out/
+*.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+# Gradle
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# =========================
+# Docker
+# =========================
+*.pid
+*.seed
+*.bak
+*.backup
+*.tmp
+*.swp
+docker-compose.override.yml
+
+# Ignore sensitive env files
+.env
+*.env.local
+*.env.*.local
+
+# =========================
+# Kubernetes
+# =========================
+# Typically you keep YAML configs, but ignore local overrides/secrets
+k8s-secret*.yaml
+*.kubeconfig

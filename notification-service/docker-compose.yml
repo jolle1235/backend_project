@@ -1,0 +1,9 @@
+version: "3.9"
+services:
+  notification-service:
+    build: .
+    image: notification-service:latest
+    ports:
+      - "8000:8000"
+    environment:
+      - LOG_LEVEL=info
